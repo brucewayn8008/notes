@@ -17,7 +17,7 @@ https://kdbmyprd.temenoscloud.com/services/data/v1/*
 API	
 10
 Medium
-
+https://www.instagram.com/swerikcodes?dmpr=MXZyeXJzdXhiZXVoMQ==
 kdbmyprd.temenoscloud.com/appconfig/
 API	
 0
